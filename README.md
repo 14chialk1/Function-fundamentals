@@ -1,2 +1,1 @@
-# Function-fundamentals
-Function funamentals 
+This is a place for code on functions
